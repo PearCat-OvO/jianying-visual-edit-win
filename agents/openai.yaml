@@ -1,0 +1,4 @@
+interface:
+  display_name: "剪映可视化剪辑 · Windows"
+  short_description: "在 Windows 剪映按剧本和素材剪片，检查首尾帧，配乐、配音并添加字幕"
+  default_prompt: "请用 $jianying-visual-edit-win 在 Windows 剪映专业版按剧本和素材制作可编辑草稿，检查剧情和动作衔接，优先用剪映曲库配乐，完成后不导出。"
